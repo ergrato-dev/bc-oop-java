@@ -20,3 +20,11 @@ Reglas duras:
 - Un proyecto hilo conductor (`docs/proyecto-hilo-conductor.md`).
 - Rediseño en bloques de 5 semanas por sesión, un commit por semana. La versión anterior (10 semanas x 4 h) vive en el tag `legacy-10w`.
 - Antes de cada commit: `./scripts/verificar-enlaces.sh` en verde. Al publicar una semana, marcarla ✅ en `bootcamp/README.md`.
+
+<!-- uso-ia:inicio -->
+## Uso de IA e integridad académica
+
+- Toda semana nueva lleva el aviso de uso de IA en el proyecto y en la rúbrica, antes del primer `##`.
+  Copia el bloque `uso-ia` de una semana existente y ajusta los enlaces.
+- La norma está en `docs/uso-de-ia.md`. No la contradigas en enunciados ni rúbricas.
+<!-- uso-ia:fin -->

@@ -30,6 +30,22 @@ Al finalizar el bootcamp serás capaz de:
 
 ---
 
+<!-- uso-ia:inicio -->
+## 🤖 Uso de IA e integridad académica
+
+> [!IMPORTANT]
+> **Puedes usar IA, pero es obligatorio declararla y citarla.** Toda entrega incluye un archivo
+> `USO-IA.md`, también si no usaste IA. Sin esa declaración, la entrega no se evalúa. Ocultar el uso de
+> IA se trata como plagio.
+
+- 📜 [Política de uso de IA](docs/uso-de-ia.md): qué se declara, cómo se cita y cómo afecta la evaluación.
+- 📝 [Plantilla `USO-IA.md`](docs/plantillas/USO-IA.md): cópiala en cada entrega.
+
+Este material se elaboró con asistencia de IA generativa. El historial de commits registra la participación de Claude (Anthropic). El autor del bootcamp responde por su contenido.
+<!-- uso-ia:fin -->
+
+---
+
 ## 🗓️ Estructura
 
 Cinco fases: Java base (01-04), POO (05-11), Java profesional (12-16), análisis y diseño (17-21) e integración (22-24). El temario semana a semana está en el **[índice de semanas](bootcamp/README.md)**.

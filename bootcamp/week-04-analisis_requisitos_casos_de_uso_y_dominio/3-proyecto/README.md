@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora has programado reglas sueltas de tu dominio. Esta semana te paras a **analizarlo**: escribes en `docs/analisis.md` qué debe hacer tu sistema, cómo lo usan sus actores y qué objetos tiene. Es el plano de lo que programarás desde la semana 05.

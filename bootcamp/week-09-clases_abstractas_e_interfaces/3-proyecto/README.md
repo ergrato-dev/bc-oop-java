@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu `Inventory` ya sabe contar las entidades disponibles. Pero mañana querrás las que tienen una palabra en el nombre, las agotadas, las de una talla... y si cada pregunta es un método nuevo en el inventario, el inventario no para de crecer. Esta semana escribes un **contrato**, la interfaz `Criterion`, y le das a tu `Inventory` dos métodos que trabajan con **cualquier** criterio, también con los que todavía no existen.

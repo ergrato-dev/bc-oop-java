@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu sistema de gestión gana sus **reglas de negocio**: cuántos días se pasa algo de su plazo, cuánto se cobra por ello, si una cantidad escrita por el usuario es válida y si se puede abrir una reserva nueva. Viven en la clase `Rules`, con cuatro métodos estáticos:

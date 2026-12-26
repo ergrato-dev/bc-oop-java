@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu clase de la semana 05 (`Bicycle` en el servicio de bicicletas) funciona, pero no se protege: cualquier línea de tu programa puede escribir `bicycle.quantity = -5` o crear una bicicleta con código `"???"`. Esta semana la **encapsulas**, y le das un dueño a la colección: un `Inventory` que guarda tus objetos y pone las reglas que un objeto solo no puede cumplir.

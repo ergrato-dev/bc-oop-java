@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora, cuando tu inventario no podía sacar una unidad, lanzaba una excepción, y quien lo llamaba tenía que acordarse de atraparla. El nivel de unidades era un texto, `"agotado"` o `"bajo"`, y un texto mal escrito compila igual. Esta semana cambias las dos cosas por **tipos**: un resultado que solo puede ser de dos formas y un nivel que solo puede tener cuatro valores. El compilador comprueba por ti que tratas todos los casos.

@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La semana 01 trataba **un** registro; esta trata **varios**. Añades a tu proyecto la clase `Stock`, con las reglas del inventario de tu dominio: leer una lista de códigos, validarlos, buscarlos, sumar cantidades, clasificarlas y sacar un informe. Los datos viajan en dos **arrays paralelos**: `codes[i]` tiene `quantities[i]` unidades. En la semana 05 cada par será un objeto; en la 13, una colección. Lo que aprendes hoy (recorrer, buscar, acumular) es lo que esas versiones hacen por dentro.

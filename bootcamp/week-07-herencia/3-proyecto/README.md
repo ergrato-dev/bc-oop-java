@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu clase de la semana 06 (`Bicycle` en el servicio de bicicletas) se protege sola y vive en un `Inventory`. Esta semana le das una **subclase**: una variante de tu entidad que guarda una **reserva**, unas últimas unidades que no se sacan nunca. En la Biblioteca es el ejemplar de consulta que no sale de la sala; en una farmacia, el stock mínimo de un medicamento crítico; en tu dominio, lo que tenga sentido (la bicicleta de repuesto del taller, la habitación que el hotel no vende).

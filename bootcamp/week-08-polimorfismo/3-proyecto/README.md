@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu clase (`Bicycle` en el servicio de bicicletas) ya tiene una hija, la de la reserva. Esta semana le das **una segunda hija**, que cuenta sus salidas, y le enseñas a tu `Inventory` dos cosas nuevas que funcionan con las tres clases **sin preguntar de cuál es cada objeto**. En la Biblioteca, la segunda hija es el libro del que se quiere saber cuántas veces se prestó; en tu dominio, lo que tenga sentido (cuántas veces se alquiló una bicicleta, cuántas noches se vendió una habitación).

@@ -2,6 +2,12 @@
 
 ⏱️ 3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora tu entidad principal vivía repartida en arrays paralelos: `codes[i]`, `titles[i]` y `quantities[i]` hablaban de lo mismo, y solo tú sabías que era así. Esta semana la conviertes en una **clase** de tu dominio (`Bicycle` en el servicio de bicicletas de la semana 04), y cada registro pasa a ser un objeto con sus datos dentro.
